@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body { font-family: 'Inter', system-ui, sans-serif; background: #f1f5f9; }
+h2 { color: #0f172a; font-weight: 700; letter-spacing: -0.02em; }
+button { transition: all 0.2s ease; border-radius: 8px; }
+input, select { border-color: #cbd5e1; border-radius: 8px; padding: 8px 12px; }
+.card { background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); padding: 20px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #e2e8f0; padding: 10px; }
+th { background: #f8fafc; font-weight: 600; }

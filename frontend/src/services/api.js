@@ -1,0 +1,11 @@
+import axios from 'axios';
+export const api = axios.create({ baseURL: 'http://127.0.0.1:8000' });
+export const getHealth = () => api.get('/health');
+export const getCategories = () => api.get('/categories');
+export const getModels = () => api.get('/models');
+export const predict = (fd) => api.post('/predict', fd);
+export const getHistory = () => api.get('/history');
+export const getHistoryItem = (id) => api.get(`/history/${id}`);
+export const deleteHistory = (id) => api.delete(`/history/${id}`);
+export const getSampleImages = () => api.get('/sample-images');
+export const getReportUrl = (id) => `http://127.0.0.1:8000/reports/${id}`;
